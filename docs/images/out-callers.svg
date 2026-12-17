@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="954" height="153" viewBox="0 0 954 153" role="img" aria-label="dx callers — one overload, through bytecode">
+<rect width="954" height="153" rx="10" fill="#0d1117"/>
+<rect width="954" height="30" rx="10" fill="#161b22"/><rect y="20" width="954" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="5.5" fill="#ff5f56"/><circle cx="36" cy="15" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5.5" fill="#27c93f"/>
+<text x="477.0" y="19.5" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif,-apple-system,Segoe UI,sans-serif" font-size="12">dx callers — one overload, through bytecode</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">
+<text x="16" y="54" xml:space="preserve"><tspan fill="#7ee787">$</tspan> <tspan fill="#c9d1d9" font-weight="bold">dx callers Element.selectFirst --desc "(Ljava/lang/String;)Lorg/jsoup/nodes/Element;" --classes jsoup.jar</tspan></text>
+<text x="16" y="73" xml:space="preserve"><tspan fill="#56d4dd" font-weight="bold"># callers org.jsoup.nodes.Element.selectFirst(String)  2 call site(s) in 2 method(s)  </tspan><tspan fill="#d2a8ff">exact</tspan><tspan fill="#56d4dd">  cached</tspan></text>
+<text x="16" y="92" xml:space="preserve"><tspan fill="#8b949e">note: call instructions in the scanned classes only. Not seen: reflection and method handles, …</tspan></text>
+<text x="16" y="111" xml:space="preserve">org.jsoup.nodes.FormElement.formData()  1 call(s)  invokevirtual  names-target  <tspan fill="#7ee787">org/jsoup/nodes/FormElement.java:119</tspan></text>
+<text x="16" y="130" xml:space="preserve">org.jsoup.nodes.Document.ensureMetaCharsetElement()  1 call(s)  invokevirtual  resolves-to-target via org.jsoup.nodes…</text>
+</g>
+</svg>

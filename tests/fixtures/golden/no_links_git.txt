@@ -1,0 +1,69 @@
+$ dx index  [git]  exit 0
+# gitrepo  index  4 files  18 definitions  syntax  built  <s>
+elapsed <s>  index 0.0 MB
+$ dx def abbreviate  [git]  exit 0
+# def abbreviate  1 definition(s) in 1 file(s)  syntax  cached
+src/org/demo/Util.java  Util  public static String abbreviate(String s, int max)  L4-L6
+$ dx refs Color  [git]  exit 0
+# refs Color  2 line(s) in 1 file(s)  name-match  cached
+matches by name only; 1 definition(s) of this name exist
+src/org/demo/Color.java:7  in paint  void paint(Color color);
+src/org/demo/Color.java:11  in paint  public void paint(Color color) {
+$ dx repos  [git]  exit 0
+# gitrepo  repos  0 imported  import-resolved  cached
+no repos imported; add one with: dx import <metadata file> --as <name>
+$ dx export  [git]  exit 0
+# gitrepo  export  18 definitions  syntax  cached
+wrote .dixit/export/dixit-metadata.json
+18 definitions in 4 file(s)  <n> bytes
+working tree has uncommitted changes; recorded as d056c53813+dirty
+$ dx export --out out.json  [git]  exit 0
+# gitrepo  export  18 definitions  syntax  cached
+wrote out.json
+18 definitions in 4 file(s)  <n> bytes
+working tree has uncommitted changes; recorded as d056c53813+dirty
+$ dx history src/org/demo/Util.java  [git]  exit 0
+# src/org/demo/Util.java  history  2 commits  git  fresh
+first: 2026-01-01  last: 2026-02-01
+authors:
+  2  Ada Test
+changes with (share of 2 commits):
+  1  50%  Script.java
+  1  50%  src/org/demo/Color.java
+  1  50%  src/org/demo/Shapes.java
+$ dx history src/org/demo/Util.java --top 1  [git]  exit 0
+# src/org/demo/Util.java  history  2 commits  git  cached
+first: 2026-01-01  last: 2026-02-01
+authors:
+  2  Ada Test
+changes with (share of 2 commits):
+  1  50%  Script.java
+$ dx hotspots  [git]  exit 0
+# gitrepo  hotspots  top 4 of 4 files  git  cached
+2  src/org/demo/Util.java  13
+1  Script.java  7
+1  src/org/demo/Color.java  14
+1  src/org/demo/Shapes.java  29
+$ dx commands  [git]  exit 0
+# gitrepo  commands  0 build systems  detected  fresh
+tools:
+  git  missing
+$ dx modules  [git]  exit 0
+# gitrepo  modules  0 modules  detected  fresh
+$ dx slice src/org/demo/Util.java twice  [git]  exit 0
+# src/org/demo/Util.java  twice  L8-L10  syntax  fresh
+8	    public static int twice(Shapes shapes) {
+9	        return shapes.area(2) * 2;
+10	    }
+$ dx deps src/org/demo/Util.java  [git]  exit 0
+# src/org/demo/Util.java  deps  1 file(s)  import-resolved  cached
+src/org/demo/Shapes.java  Shapes
+external: 0 import(s) from 0 package(s) outside this repo
+$ dx dependents src/org/demo/Shapes.java  [git]  exit 0
+# src/org/demo/Shapes.java  dependents  1 file(s)  import-resolved  cached
+src/org/demo/Util.java  Shapes
+$ dx callers Util.twice  [git]  exit 1
+stderr: dx: no compiled classes found under gitrepo; build the project first or pass --classes
+$ dx link --list  [git]  exit 0
+# gitrepo  links  0 links  detected  fresh
+no links; add one with: dx link <folder> or dx link --discover <folder>

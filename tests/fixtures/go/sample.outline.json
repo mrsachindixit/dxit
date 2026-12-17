@@ -1,0 +1,19 @@
+[
+  ["constant", "MaxSize", 6, 6, 0, ""],
+  ["variable", "Name", 10, 10, 0, ""],
+  ["variable", "Other", 11, 11, 0, ""],
+  ["struct", "Greeter", 15, 20, 0, ""],
+  ["field", "Name", 17, 17, 1, "Greeter"],
+  ["field", "Count", 18, 18, 1, "Greeter"],
+  ["field", "Base", 19, 19, 1, "Greeter"],
+  ["method", "Greet", 23, 25, 1, "Greeter"],
+  ["method", "Reset", 28, 29, 1, "Greeter"],
+  ["function", "Greet", 32, 34, 0, ""],
+  ["struct", "Box", 37, 39, 0, ""],
+  ["field", "Value", 38, 38, 1, "Box"],
+  ["function", "First", 42, 44, 0, ""],
+  ["type", "Alias", 47, 47, 0, ""],
+  ["interface", "Stringer", 50, 54, 0, ""],
+  ["method", "String", 52, 52, 1, "Stringer"],
+  ["method", "Len", 53, 53, 1, "Stringer"]
+]

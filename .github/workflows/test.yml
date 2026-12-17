@@ -1,0 +1,120 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Full CI matrix: Ubuntu, Windows, and macOS across Python 3.12–3.14, plus slow suite (Java 21 + Node 22).
+
+jobs:
+  quick:
+    name: quick · ubuntu · py3.14
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.14"
+      - name: Install
+        run: uv sync --python 3.14
+      - name: dx runs
+        run: uv run --python 3.14 dx --version
+      - name: Fast suite
+        run: uv run --python 3.14 pytest -q
+
+  fast:
+    name: fast · ${{ matrix.os }} · py${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install
+        run: uv sync --python ${{ matrix.python }}
+      - name: dx runs
+        run: uv run --python ${{ matrix.python }} dx --version
+      - name: Fast suite
+        run: uv run --python ${{ matrix.python }} pytest -q
+
+  full:
+    name: full · ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.14"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install
+        run: uv sync
+      - name: Full suite
+        run: uv run pytest -q -m "slow or not slow"
+
+  # Clean-machine install: a fresh runner with nothing preinstalled from this repo installs dxit
+  # straight from GitHub (pip, pipx, uv) and runs a few commands in a new git repository.
+  install:
+    name: install from GitHub · ${{ matrix.os }}
+    if: github.event_name != 'pull_request'
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    defaults:
+      run:
+        shell: bash
+    env:
+      SRC: git+https://github.com/${{ github.repository }}@${{ github.sha }}
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: pip install
+        run: |
+          python -m venv venv-pip
+          if [ -f venv-pip/Scripts/activate ]; then . venv-pip/Scripts/activate; else . venv-pip/bin/activate; fi
+          python -m pip install -q "$SRC"
+          dx --version
+          dxit --version
+      - name: pipx install
+        run: |
+          pipx install "$SRC"
+          dx --version
+      - uses: astral-sh/setup-uv@v6
+      - name: uv tool install
+        run: |
+          uv tool install --force "$SRC"
+          uv tool run --from "$SRC" dx --version
+      - name: smoke test in a new git repository
+        run: |
+          if [ -f venv-pip/Scripts/activate ]; then . venv-pip/Scripts/activate; else . venv-pip/bin/activate; fi
+          mkdir demo && cd demo
+          git init -q && git config user.email ci@example.com && git config user.name ci
+          printf 'def area(r):\n    return 3.14 * r * r\n' > shapes.py
+          git add . && git commit -qm init
+          dx outline shapes.py
+          printf 'def area(r, pi=3.14):\n    return pi * r * r\n' > shapes.py
+          dx changed
+          dx insights report --out report.html
+          test -s report.html

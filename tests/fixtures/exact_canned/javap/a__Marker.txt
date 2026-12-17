@@ -1,0 +1,21 @@
+Classfile /tmp/exact_canned/a/Marker.class
+  Last modified Nov 28, 2026; size 94 bytes
+  SHA-256 checksum 9c4ba36314bf891df9660f94a39d5df5aee4f94d0e8cf59c7da1782cfb780247
+  Compiled from "Outer.java"
+interface a.Marker
+  minor version: 0
+  major version: 66
+  flags: (0x0600) ACC_INTERFACE, ACC_ABSTRACT
+  this_class: #1                          // a/Marker
+  super_class: #3                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 0, attributes: 1
+Constant pool:
+  #1 = Class              #2              // a/Marker
+  #2 = Utf8               a/Marker
+  #3 = Class              #4              // java/lang/Object
+  #4 = Utf8               java/lang/Object
+  #5 = Utf8               SourceFile
+  #6 = Utf8               Outer.java
+{
+}
+SourceFile: "Outer.java"

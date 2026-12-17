@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="767" height="172" viewBox="0 0 767 172" role="img" aria-label="dx implementers — every class behind an interface">
+<rect width="767" height="172" rx="10" fill="#0d1117"/>
+<rect width="767" height="30" rx="10" fill="#161b22"/><rect y="20" width="767" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="5.5" fill="#ff5f56"/><circle cx="36" cy="15" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5.5" fill="#27c93f"/>
+<text x="383.5" y="19.5" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif,-apple-system,Segoe UI,sans-serif" font-size="12">dx implementers — every class behind an interface</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">
+<text x="16" y="54" xml:space="preserve"><tspan fill="#7ee787">$</tspan> <tspan fill="#c9d1d9" font-weight="bold">dx implementers NodeVisitor --classes jsoup.jar</tspan></text>
+<text x="16" y="73" xml:space="preserve"><tspan fill="#56d4dd" font-weight="bold"># implementers org.jsoup.select.NodeVisitor  4 class(es)  </tspan><tspan fill="#d2a8ff">exact</tspan><tspan fill="#56d4dd">  cached</tspan></text>
+<text x="16" y="92" xml:space="preserve"><tspan fill="#8b949e">note: scanned classes only. Not seen: lambdas and method references that implement the type, …</tspan></text>
+<text x="16" y="111" xml:space="preserve">org.jsoup.helper.W3CDom.W3CBuilder</text>
+<text x="16" y="130" xml:space="preserve">org.jsoup.nodes.Element.TextAccumulator</text>
+<text x="16" y="149" xml:space="preserve"><tspan fill="#8b949e">…</tspan></text>
+</g>
+</svg>

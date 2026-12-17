@@ -1,0 +1,11 @@
+[
+  ["struct", "Holder", 5, 7, 0, ""],
+  ["field", "item", 6, 6, 1, "Holder"],
+  ["trait", "Get", 10, 16, 0, ""],
+  ["type", "Output", 12, 12, 1, "Get"],
+  ["method", "get", 15, 15, 1, "Get"],
+  ["impl", "Holder", 18, 24, 0, ""],
+  ["type", "Output", 19, 19, 1, "Holder"],
+  ["method", "get", 21, 23, 1, "Holder"],
+  ["function", "make", 28, 30, 0, ""]
+]

@@ -1,0 +1,6 @@
+[
+  ["field", "VERSION", 1, 1, 0, ""],
+  ["function", "identity", 4, 6, 0, ""],
+  ["class", "DefaultExport", 8, 12, 0, ""],
+  ["method", "method", 9, 11, 1, "DefaultExport"]
+]

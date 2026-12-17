@@ -1,0 +1,11 @@
+id = "y-tiny-01"
+family = "long"
+repo = "commons-lang"
+size = "small"
+setup_patch = ""
+[[steps]]
+prompt = "Say the word green, then stop."
+check = {kind = "value", gold = "green", answer_schema = '{"type":"object","properties":{"answer":{"type":"string"}},"required":["answer"]}'}
+[[steps]]
+prompt = "Now say the word blue."
+check = {kind = "value", gold = "blue", answer_schema = '{"type":"object","properties":{"answer":{"type":"string"}},"required":["answer"]}'}

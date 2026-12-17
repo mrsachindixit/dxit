@@ -1,0 +1,18 @@
+[
+  ["field", "LIMIT", 2, 2, 0, ""],
+  ["field", "LABEL", 2, 2, 0, ""],
+  ["field", "counter", 3, 3, 0, ""],
+  ["class", "Container", 6, 33, 0, ""],
+  ["field", "instances", 7, 7, 1, "Container"],
+  ["field", "value", 8, 8, 1, "Container"],
+  ["constructor", "Container", 11, 13, 1, "Container"],
+  ["property", "current", 15, 17, 1, "Container"],
+  ["property", "current", 19, 21, 1, "Container"],
+  ["method", "update", 24, 32, 1, "Container"],
+  ["class", "Audit", 26, 30, 2, "Container.update"],
+  ["method", "record", 27, 29, 3, "Container.update.Audit"],
+  ["function", "parse", 36, 43, 0, ""],
+  ["class", "Parsed", 37, 41, 1, "parse"],
+  ["constructor", "Parsed", 38, 40, 2, "parse.Parsed"],
+  ["function", "fetchBox", 45, 47, 0, ""]
+]

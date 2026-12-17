@@ -1,0 +1,33 @@
+Classfile /tmp/exact_canned/gx/D.class
+  Last modified Nov 28, 2026; size 164 bytes
+  SHA-256 checksum 107eee71f15672d2979ecfa5273ffa5ea3bf1e74e2e981779ef17c5030d1c759
+  Compiled from "Cases.java"
+interface gx.D
+  minor version: 0
+  major version: 66
+  flags: (0x0600) ACC_INTERFACE, ACC_ABSTRACT
+  this_class: #1                          // gx/D
+  super_class: #3                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 1, attributes: 1
+Constant pool:
+   #1 = Class              #2             // gx/D
+   #2 = Utf8               gx/D
+   #3 = Class              #4             // java/lang/Object
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               d
+   #6 = Utf8               ()V
+   #7 = Utf8               Code
+   #8 = Utf8               LineNumberTable
+   #9 = Utf8               SourceFile
+  #10 = Utf8               Cases.java
+{
+  public default void d();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=0, locals=1, args_size=1
+         0: return
+      LineNumberTable:
+        line 34: 0
+}
+SourceFile: "Cases.java"

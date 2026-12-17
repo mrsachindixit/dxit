@@ -1,0 +1,23 @@
+{
+  "set": "hr1-v2-grok-47",
+  "host": "opencode",
+  "model": "opencode-go/grok-4.7",
+  "reps": 1,
+  "cap_usd": 4.0,
+  "tasks": [
+    "hr1r-impact-01-doctype-sig",
+    "hr1r-callers-01-element-attr",
+    "hr1r-callers-02-attributes-put",
+    "hr1r-impl-01-jsoup-node",
+    "hr1r-impl-02-lang-tostringstyle",
+    "hr1r-bcdeps-01-jsoup-tag",
+    "hr1r-bcdeps-02-jsoup-attributes",
+    "hr1r-xrepo-01-classutils",
+    "hr1r-xrepo-02-strings",
+    "hr1r-coupling-01-gson-adapter",
+    "hr1r-coupling-02-lang-mutable",
+    "hr1r-scip-01-ts-codec"
+  ],
+  "dx_setup": "dx setup --host opencode --note (zero MCP; silent hooks + skills + 4-line note)",
+  "created_utc": "2026-12-17T00:27:12.710341+00:00"
+}

@@ -1,0 +1,16 @@
+[
+  ["type", "Config", 1, 11, 0, ""],
+  ["type", "Mode", 2, 2, 1, "Config"],
+  ["interface", "Options", 4, 7, 1, "Config"],
+  ["property", "mode", 5, 5, 2, "Config.Options"],
+  ["field", "DEFAULTS", 9, 9, 1, "Config"],
+  ["function", "define", 10, 10, 1, "Config"],
+  ["enum", "Colour", 13, 16, 0, ""],
+  ["enum_constant", "Red", 14, 14, 1, "Colour"],
+  ["enum_constant", "Green", 15, 15, 1, "Colour"],
+  ["class", "Store", 18, 21, 0, ""],
+  ["method", "get", 19, 19, 1, "Store"],
+  ["method", "put", 20, 20, 1, "Store"],
+  ["class", "default", 23, 25, 0, ""],
+  ["field", "ready", 24, 24, 1, "default"]
+]

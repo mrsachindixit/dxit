@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="954" height="305" viewBox="0 0 954 305" role="img" aria-label="dx insights review — the edit, judged against history">
+<rect width="954" height="305" rx="10" fill="#0d1117"/>
+<rect width="954" height="30" rx="10" fill="#161b22"/><rect y="20" width="954" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="5.5" fill="#ff5f56"/><circle cx="36" cy="15" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5.5" fill="#27c93f"/>
+<text x="477.0" y="19.5" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif,-apple-system,Segoe UI,sans-serif" font-size="12">dx insights review — the edit, judged against history</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">
+<text x="16" y="54" xml:space="preserve"><tspan fill="#7ee787">$</tspan> <tspan fill="#c9d1d9" font-weight="bold">dx insights review</tspan></text>
+<text x="16" y="73" xml:space="preserve"><tspan fill="#56d4dd" font-weight="bold"># dxit  insights review  working tree  1 file(s)  risk high  </tspan><tspan fill="#d2a8ff">import-resolved</tspan><tspan fill="#56d4dd">  fresh</tspan></text>
+<text x="16" y="92" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">risk summary:</tspan> 6 strongly coupled file(s) (&gt;=<tspan fill="#ffa657">60%</tspan>) missing from diff; 1 hotspot file(s) touched; 1 public signature cha…</text>
+<text x="16" y="111" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">touched files (1):</tspan></text>
+<text x="16" y="130" xml:space="preserve">  <tspan fill="#7ee787">src/dxit/impact.py</tspan>  hotspot #125 (score 9096, 4 changes) | main: Sachin Dixit (<tspan fill="#ffa657">100%</tspan>)</text>
+<text x="16" y="149" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">missing strongly coupled files (&gt;=60%, 6):</tspan></text>
+<text x="16" y="168" xml:space="preserve">  <tspan fill="#7ee787">docs/user-guide.md</tspan>  (<tspan fill="#ffa657">75%</tspan>, <tspan fill="#7ee787">3/4</tspan> commits with <tspan fill="#7ee787">src/dxit/impact.py</tspan>, <tspan fill="#ffa657">hidden</tspan>)</text>
+<text x="16" y="187" xml:space="preserve">  <tspan fill="#7ee787">tests/test_impact.py</tspan>  (<tspan fill="#ffa657">75%</tspan>, <tspan fill="#7ee787">3/4</tspan> commits with <tspan fill="#7ee787">src/dxit/impact.py</tspan>, coupled)</text>
+<text x="16" y="206" xml:space="preserve">  …</text>
+<text x="16" y="225" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">changed public signatures (1):</tspan></text>
+<text x="16" y="244" xml:space="preserve">  <tspan fill="#7ee787">src/dxit/impact.py</tspan>  <tspan fill="#ffa657">[modified]</tspan>  public_signatures_of: def public_signatures_of(rel: str, data: bytes) -&gt; dict[tupl…</text>
+<text x="16" y="263" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">affected tests to run (1):</tspan></text>
+<text x="16" y="282" xml:space="preserve">  <tspan fill="#7ee787">tests/test_impact.py</tspan>  convention</text>
+</g>
+</svg>

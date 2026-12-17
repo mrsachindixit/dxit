@@ -1,0 +1,47 @@
+Classfile /tmp/exact_canned/gx/Other.class
+  Last modified Nov 28, 2026; size 230 bytes
+  SHA-256 checksum 7891cbdf6a7490c5c2d5dad636bff35caa6e3acecfd2e6b09d9a520dcf9827e5
+  Compiled from "Cases.java"
+class gx.Other
+  minor version: 0
+  major version: 66
+  flags: (0x0020) ACC_SUPER
+  this_class: #7                          // gx/Other
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 1
+Constant pool:
+   #1 = Methodref          #2.#3          // java/lang/Object."<init>":()V
+   #2 = Class              #4             // java/lang/Object
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = Class              #8             // gx/Other
+   #8 = Utf8               gx/Other
+   #9 = Utf8               Code
+  #10 = Utf8               LineNumberTable
+  #11 = Utf8               d
+  #12 = Utf8               SourceFile
+  #13 = Utf8               Cases.java
+{
+  gx.Other();
+    descriptor: ()V
+    flags: (0x0000)
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 37: 0
+
+  public void d();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=0, locals=1, args_size=1
+         0: return
+      LineNumberTable:
+        line 39: 0
+}
+SourceFile: "Cases.java"

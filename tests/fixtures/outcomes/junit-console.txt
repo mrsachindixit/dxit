@@ -1,0 +1,11 @@
+Failures (1):
+  JUnit Jupiter:WidgetTest:testWidget()
+    MethodSource [className = 'com.acme.WidgetTest', methodName = 'testWidget', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <good> but was: <bad>
+       com.acme.Widget.check(Widget.java:4)
+       com.acme.WidgetTest.testWidget(WidgetTest.java:3)
+
+Test run finished after 52 ms
+[         2 tests found           ]
+[         1 tests successful      ]
+[         1 tests failed          ]

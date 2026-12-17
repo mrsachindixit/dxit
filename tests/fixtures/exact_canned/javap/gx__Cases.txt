@@ -1,0 +1,198 @@
+Classfile /tmp/exact_canned/gx/Cases.class
+  Last modified Nov 28, 2026; size 1462 bytes
+  SHA-256 checksum 99245610562aa5bc1dea246709d4f5c2a53c6225eef30e8ecac23a0892ed3c24
+  Compiled from "Cases.java"
+public class gx.Cases
+  minor version: 0
+  major version: 66
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #50                         // gx/Cases
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 7, attributes: 3
+Constant pool:
+   #1 = Methodref          #2.#3          // java/lang/Object."<init>":()V
+   #2 = Class              #4             // java/lang/Object
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = Methodref          #8.#9          // gx/Base.m:()V
+   #8 = Class              #10            // gx/Base
+   #9 = NameAndType        #11:#6         // m:()V
+  #10 = Utf8               gx/Base
+  #11 = Utf8               m
+  #12 = Methodref          #13.#9         // gx/Mid.m:()V
+  #13 = Class              #14            // gx/Mid
+  #14 = Utf8               gx/Mid
+  #15 = Methodref          #16.#9         // gx/Leaf.m:()V
+  #16 = Class              #17            // gx/Leaf
+  #17 = Utf8               gx/Leaf
+  #18 = Methodref          #19.#20        // gx/X.d:()V
+  #19 = Class              #21            // gx/X
+  #20 = NameAndType        #22:#6         // d:()V
+  #21 = Utf8               gx/X
+  #22 = Utf8               d
+  #23 = Methodref          #24.#20        // gx/Y.d:()V
+  #24 = Class              #25            // gx/Y
+  #25 = Utf8               gx/Y
+  #26 = String             #27            // a
+  #27 = Utf8               a
+  #28 = InterfaceMethodref #29.#30        // gx/H.handle:(Ljava/lang/Object;)V
+  #29 = Class              #31            // gx/H
+  #30 = NameAndType        #32:#33        // handle:(Ljava/lang/Object;)V
+  #31 = Utf8               gx/H
+  #32 = Utf8               handle
+  #33 = Utf8               (Ljava/lang/Object;)V
+  #34 = String             #35            // b
+  #35 = Utf8               b
+  #36 = Methodref          #37.#38        // gx/SH.handle:(Ljava/lang/String;)V
+  #37 = Class              #39            // gx/SH
+  #38 = NameAndType        #32:#40        // handle:(Ljava/lang/String;)V
+  #39 = Utf8               gx/SH
+  #40 = Utf8               (Ljava/lang/String;)V
+  #41 = Methodref          #2.#42         // java/lang/Object.toString:()Ljava/lang/String;
+  #42 = NameAndType        #43:#44        // toString:()Ljava/lang/String;
+  #43 = Utf8               toString
+  #44 = Utf8               ()Ljava/lang/String;
+  #45 = Methodref          #16.#42        // gx/Leaf.toString:()Ljava/lang/String;
+  #46 = InvokeDynamic      #0:#47         // #0:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #47 = NameAndType        #48:#49        // makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #48 = Utf8               makeConcatWithConstants
+  #49 = Utf8               (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #50 = Class              #51            // gx/Cases
+  #51 = Utf8               gx/Cases
+  #52 = Utf8               Code
+  #53 = Utf8               LineNumberTable
+  #54 = Utf8               base
+  #55 = Utf8               (Lgx/Base;)V
+  #56 = Utf8               mid
+  #57 = Utf8               (Lgx/Mid;)V
+  #58 = Utf8               leaf
+  #59 = Utf8               (Lgx/Leaf;)V
+  #60 = Utf8               defaults
+  #61 = Utf8               (Lgx/X;Lgx/Y;)V
+  #62 = Utf8               generic
+  #63 = Utf8               (Lgx/H;Lgx/SH;)V
+  #64 = Utf8               Signature
+  #65 = Utf8               (Lgx/H<Ljava/lang/String;>;Lgx/SH;)V
+  #66 = Utf8               text
+  #67 = Utf8               (Ljava/lang/Object;Lgx/Leaf;)Ljava/lang/String;
+  #68 = Utf8               SourceFile
+  #69 = Utf8               Cases.java
+  #70 = Utf8               BootstrapMethods
+  #71 = String             #72            // \u0001\u0001
+  #72 = Utf8               \u0001\u0001
+  #73 = MethodHandle       6:#74          // REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #74 = Methodref          #75.#76        // java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #75 = Class              #77            // java/lang/invoke/StringConcatFactory
+  #76 = NameAndType        #48:#78        // makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #77 = Utf8               java/lang/invoke/StringConcatFactory
+  #78 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #79 = Utf8               InnerClasses
+  #80 = Class              #81            // java/lang/invoke/MethodHandles$Lookup
+  #81 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #82 = Class              #83            // java/lang/invoke/MethodHandles
+  #83 = Utf8               java/lang/invoke/MethodHandles
+  #84 = Utf8               Lookup
+{
+  public gx.Cases();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 58: 0
+
+  void base(gx.Base);
+    descriptor: (Lgx/Base;)V
+    flags: (0x0000)
+    Code:
+      stack=1, locals=2, args_size=2
+         0: aload_1
+         1: invokevirtual #7                  // Method gx/Base.m:()V
+         4: return
+      LineNumberTable:
+        line 60: 0
+        line 61: 4
+
+  void mid(gx.Mid);
+    descriptor: (Lgx/Mid;)V
+    flags: (0x0000)
+    Code:
+      stack=1, locals=2, args_size=2
+         0: aload_1
+         1: invokevirtual #12                 // Method gx/Mid.m:()V
+         4: return
+      LineNumberTable:
+        line 64: 0
+        line 65: 4
+
+  void leaf(gx.Leaf);
+    descriptor: (Lgx/Leaf;)V
+    flags: (0x0000)
+    Code:
+      stack=1, locals=2, args_size=2
+         0: aload_1
+         1: invokevirtual #15                 // Method gx/Leaf.m:()V
+         4: return
+      LineNumberTable:
+        line 68: 0
+        line 69: 4
+
+  void defaults(gx.X, gx.Y);
+    descriptor: (Lgx/X;Lgx/Y;)V
+    flags: (0x0000)
+    Code:
+      stack=1, locals=3, args_size=3
+         0: aload_1
+         1: invokevirtual #18                 // Method gx/X.d:()V
+         4: aload_2
+         5: invokevirtual #23                 // Method gx/Y.d:()V
+         8: return
+      LineNumberTable:
+        line 72: 0
+        line 73: 4
+        line 74: 8
+
+  void generic(gx.H<java.lang.String>, gx.SH);
+    descriptor: (Lgx/H;Lgx/SH;)V
+    flags: (0x0000)
+    Code:
+      stack=2, locals=3, args_size=3
+         0: aload_1
+         1: ldc           #26                 // String a
+         3: invokeinterface #28,  2           // InterfaceMethod gx/H.handle:(Ljava/lang/Object;)V
+         8: aload_2
+         9: ldc           #34                 // String b
+        11: invokevirtual #36                 // Method gx/SH.handle:(Ljava/lang/String;)V
+        14: return
+      LineNumberTable:
+        line 77: 0
+        line 78: 8
+        line 79: 14
+    Signature: #65                          // (Lgx/H<Ljava/lang/String;>;Lgx/SH;)V
+
+  java.lang.String text(java.lang.Object, gx.Leaf);
+    descriptor: (Ljava/lang/Object;Lgx/Leaf;)Ljava/lang/String;
+    flags: (0x0000)
+    Code:
+      stack=2, locals=3, args_size=3
+         0: aload_1
+         1: invokevirtual #41                 // Method java/lang/Object.toString:()Ljava/lang/String;
+         4: aload_2
+         5: invokevirtual #45                 // Method gx/Leaf.toString:()Ljava/lang/String;
+         8: invokedynamic #46,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        13: areturn
+      LineNumberTable:
+        line 82: 0
+}
+SourceFile: "Cases.java"
+BootstrapMethods:
+  0: #73 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #71 \u0001\u0001
+InnerClasses:
+  public static final #84= #80 of #82;    // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

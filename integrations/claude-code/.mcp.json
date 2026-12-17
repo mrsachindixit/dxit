@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "dx": {
+      "type": "stdio",
+      "command": "dx",
+      "args": ["mcp", "--hooks", "--root", "${CLAUDE_PROJECT_DIR}"]
+    }
+  }
+}

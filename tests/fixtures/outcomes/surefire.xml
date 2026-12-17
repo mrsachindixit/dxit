@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.acme.WidgetTest" tests="2" failures="1" errors="0" skipped="0">
+  <testcase classname="com.acme.WidgetTest" name="testOk" time="0.001"/>
+  <testcase classname="com.acme.WidgetTest" name="testWidget" time="0.012">
+    <failure type="org.opentest4j.AssertionFailedError" message="expected: &lt;good&gt; but was: &lt;bad&gt;">org.opentest4j.AssertionFailedError: expected: &lt;good&gt; but was: &lt;bad&gt;
+	at com.acme.Widget.check(Widget.java:4)
+	at com.acme.WidgetTest.testWidget(WidgetTest.java:3)</failure>
+  </testcase>
+</testsuite>

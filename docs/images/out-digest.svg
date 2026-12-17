@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="767" height="172" viewBox="0 0 767 172" role="img" aria-label="dx digest — a Maven failure, without the noise">
+<rect width="767" height="172" rx="10" fill="#0d1117"/>
+<rect width="767" height="30" rx="10" fill="#161b22"/><rect y="20" width="767" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="5.5" fill="#ff5f56"/><circle cx="36" cy="15" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5.5" fill="#27c93f"/>
+<text x="383.5" y="19.5" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif,-apple-system,Segoe UI,sans-serif" font-size="12">dx digest — a Maven failure, without the noise</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">
+<text x="16" y="54" xml:space="preserve"><tspan fill="#7ee787">$</tspan> <tspan fill="#c9d1d9" font-weight="bold">mvn test 2&gt;&amp;1 | dx digest</tspan></text>
+<text x="16" y="73" xml:space="preserve"><tspan fill="#56d4dd" font-weight="bold"># digest  1 failing test(s)  1 repository frame(s)  </tspan><tspan fill="#d2a8ff">syntax</tspan><tspan fill="#56d4dd">  fresh</tspan></text>
+<text x="16" y="92" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">test:</tspan><tspan fill="#ff7b72"> org.jsoup.nodes.ElementTest.testGetElementById</tspan></text>
+<text x="16" y="111" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">message:</tspan><tspan fill="#ff7b72"> org.opentest4j.AssertionFailedError: expected: &lt;Hello there&gt; but was: &lt;Hello there &gt;</tspan></text>
+<text x="16" y="130" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">frame:</tspan><tspan fill="#c9d1d9"> <tspan fill="#7ee787">src/test/java/org/jsoup/nodes/ElementTest.java:120</tspan>  in public void testGetElementById()</tspan></text>
+<text x="16" y="149" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">counts:</tspan><tspan fill="#c9d1d9"> Tests run: 1210, Failures: 1, Errors: 0, Skipped: 3</tspan></text>
+</g>
+</svg>

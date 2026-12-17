@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="954" height="191" viewBox="0 0 954 191" role="img" aria-label="dx insights coupling — files that change together (jsoup)">
+<rect width="954" height="191" rx="10" fill="#0d1117"/>
+<rect width="954" height="30" rx="10" fill="#161b22"/><rect y="20" width="954" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="5.5" fill="#ff5f56"/><circle cx="36" cy="15" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5.5" fill="#27c93f"/>
+<text x="477.0" y="19.5" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif,-apple-system,Segoe UI,sans-serif" font-size="12">dx insights coupling — files that change together (jsoup)</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">
+<text x="16" y="54" xml:space="preserve"><tspan fill="#7ee787">$</tspan> <tspan fill="#c9d1d9" font-weight="bold">dx insights coupling</tspan></text>
+<text x="16" y="73" xml:space="preserve"><tspan fill="#56d4dd" font-weight="bold"># jsoup  coupling  top 50 of 124 pair(s)  </tspan><tspan fill="#d2a8ff">git</tspan><tspan fill="#56d4dd">  cached</tspan></text>
+<text x="16" y="92" xml:space="preserve">128  <tspan fill="#ffa657">65%</tspan>  <tspan fill="#7ee787">src/main/java/org/jsoup/nodes/Element.java</tspan>  <tspan fill="#7ee787">src/test/java/org/jsoup/nodes/ElementTest.java</tspan>  change coupling</text>
+<text x="16" y="111" xml:space="preserve">52  <tspan fill="#ffa657">63%</tspan>  <tspan fill="#7ee787">src/main/java/org/jsoup/Connection.java</tspan>  <tspan fill="#7ee787">src/main/java/org/jsoup/helper/HttpConnection.java</tspan>  change coupling</text>
+<text x="16" y="130" xml:space="preserve">40  <tspan fill="#ffa657">54%</tspan>  <tspan fill="#7ee787">src/main/java/org/jsoup/helper/HttpConnection.java</tspan>  <tspan fill="#7ee787">src/test/java/org/jsoup/integration/UrlConnectTest.java</tspan> …</text>
+<text x="16" y="149" xml:space="preserve">39  <tspan fill="#ffa657">66%</tspan>  <tspan fill="#7ee787">src/main/java/org/jsoup/parser/HtmlTreeBuilder.java</tspan>  <tspan fill="#7ee787">src/main/java/org/jsoup/parser/TreeBuilder.java</tspan>  change…</text>
+<text x="16" y="168" xml:space="preserve"><tspan fill="#8b949e">…</tspan></text>
+</g>
+</svg>

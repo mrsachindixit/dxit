@@ -1,0 +1,19 @@
+[
+  ["struct", "Point", 4, 11, 0, ""],
+  ["field", "x", 7, 7, 1, "Point"],
+  ["field", "y", 9, 9, 1, "Point"],
+  ["field", "hidden", 10, 10, 1, "Point"],
+  ["impl", "Point", 13, 23, 0, ""],
+  ["method", "new", 15, 17, 1, "Point"],
+  ["method", "origin", 20, 22, 1, "Point"],
+  ["trait", "Shape", 26, 34, 0, ""],
+  ["method", "area", 28, 28, 1, "Shape"],
+  ["method", "name", 31, 33, 1, "Shape"],
+  ["enum", "Color", 37, 43, 0, ""],
+  ["enum_constant", "Red", 39, 39, 1, "Color"],
+  ["enum_constant", "Green", 41, 41, 1, "Color"],
+  ["enum_constant", "Blue", 42, 42, 1, "Color"],
+  ["type", "Alias", 46, 46, 0, ""],
+  ["constant", "MAX", 49, 49, 0, ""],
+  ["constant", "COUNTER", 52, 52, 0, ""]
+]

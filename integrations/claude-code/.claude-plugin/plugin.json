@@ -1,0 +1,5 @@
+{
+  "name": "dx",
+  "version": "0.1.0",
+  "description": "Answers AI coding tools need that plain text cannot give: change impact (dx impact/brief), exact callers and implementers, cross-repo dependents and version skew, hidden git coupling, and build-failure digests."
+}

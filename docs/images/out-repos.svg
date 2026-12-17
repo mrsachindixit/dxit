@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="735" height="229" viewBox="0 0 735 229" role="img" aria-label="dx repos — the network and its version skew">
+<rect width="735" height="229" rx="10" fill="#0d1117"/>
+<rect width="735" height="30" rx="10" fill="#161b22"/><rect y="20" width="735" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="5.5" fill="#ff5f56"/><circle cx="36" cy="15" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5.5" fill="#27c93f"/>
+<text x="367.5" y="19.5" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif,-apple-system,Segoe UI,sans-serif" font-size="12">dx repos — the network and its version skew</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">
+<text x="16" y="54" xml:space="preserve"><tspan fill="#7ee787">$</tspan> <tspan fill="#c9d1d9" font-weight="bold">dx repos</tspan></text>
+<text x="16" y="73" xml:space="preserve"><tspan fill="#56d4dd" font-weight="bold"># lib  repos  2 linked  0 via  0 imported  </tspan><tspan fill="#d2a8ff">import-resolved</tspan><tspan fill="#56d4dd">  cached, app cached, mid cached</tspan></text>
+<text x="16" y="92" xml:space="preserve">lib  this  @-  cached</text>
+<text x="16" y="111" xml:space="preserve">app  linked  @-  cached</text>
+<text x="16" y="130" xml:space="preserve">mid  linked  @-  cached</text>
+<text x="16" y="149" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">edges:</tspan> 3</text>
+<text x="16" y="168" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">app uses lib:</tspan> 2 files  pom: org.fx:lib 1.1</text>
+<text x="16" y="187" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">app uses mid:</tspan> 2 files  pom: org.fx:mid 1.0</text>
+<text x="16" y="206" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">mid uses lib:</tspan> 3 files  pom: org.fx:lib 1.0 <tspan fill="#ffa657">(lib is 1.1)</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,61 @@
+Classfile /tmp/exact_canned/gx/Leaf.class
+  Last modified Nov 28, 2026; size 304 bytes
+  SHA-256 checksum c5270012a59e9f84ab8089f84bd744dd9d7615eb8a8162d2eaff889c80e210c4
+  Compiled from "Cases.java"
+class gx.Leaf extends gx.Mid
+  minor version: 0
+  major version: 66
+  flags: (0x0020) ACC_SUPER
+  this_class: #9                          // gx/Leaf
+  super_class: #2                         // gx/Mid
+  interfaces: 0, fields: 0, methods: 3, attributes: 1
+Constant pool:
+   #1 = Methodref          #2.#3          // gx/Mid."<init>":()V
+   #2 = Class              #4             // gx/Mid
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               gx/Mid
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = String             #8             // leaf
+   #8 = Utf8               leaf
+   #9 = Class              #10            // gx/Leaf
+  #10 = Utf8               gx/Leaf
+  #11 = Utf8               Code
+  #12 = Utf8               LineNumberTable
+  #13 = Utf8               m
+  #14 = Utf8               toString
+  #15 = Utf8               ()Ljava/lang/String;
+  #16 = Utf8               SourceFile
+  #17 = Utf8               Cases.java
+{
+  gx.Leaf();
+    descriptor: ()V
+    flags: (0x0000)
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method gx/Mid."<init>":()V
+         4: return
+      LineNumberTable:
+        line 21: 0
+
+  public void m();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=0, locals=1, args_size=1
+         0: return
+      LineNumberTable:
+        line 24: 0
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: ldc           #7                  // String leaf
+         2: areturn
+      LineNumberTable:
+        line 28: 0
+}
+SourceFile: "Cases.java"

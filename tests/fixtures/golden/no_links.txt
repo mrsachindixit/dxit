@@ -1,0 +1,216 @@
+$ dx index  [symbols]  exit 0
+# symbols  index  4 files  18 definitions  syntax  built  <s>
+elapsed <s>  index 0.0 MB
+$ dx def area  [symbols]  exit 0
+# def area  2 definition(s) in 1 file(s)  syntax  cached
+src/org/demo/Shapes.java  Shapes  public int area(int side)  L16-L18
+src/org/demo/Shapes.java  Shapes  public int area(int w, int h)  L20-L24
+$ dx def Brush.paint  [symbols]  exit 0
+# def Brush.paint  1 definition(s) in 1 file(s)  syntax  cached
+src/org/demo/Color.java  Color.Brush  public void paint(Color color)  L11-L12
+$ dx def Shapes --fqn  [symbols]  exit 0
+# def Shapes  2 definition(s) in 1 file(s)  syntax  cached
+src/org/demo/Shapes.java  -  public class Shapes  L8-L29  org.demo.Shapes
+src/org/demo/Shapes.java  Shapes  public Shapes()  L11-L13  org.demo.Shapes#Shapes
+$ dx def area --repo all  [symbols]  exit 0
+# def area  2 definition(s) in 1 file(s)  + 0 in 0 imported repo(s)  syntax  cached
+src/org/demo/Shapes.java  Shapes  public int area(int side)  L16-L18
+src/org/demo/Shapes.java  Shapes  public int area(int w, int h)  L20-L24
+$ dx def nothing  [symbols]  exit 1
+stderr: dx: no definition named 'nothing'
+$ dx def area --repo nope  [symbols]  exit 1
+stderr: dx: no imported repo named 'nope'
+$ dx refs area  [symbols]  exit 0
+# refs area  2 line(s) in 2 file(s)  name-match  cached
+matches by name only; 2 definition(s) of this name exist
+src/org/demo/Shapes.java:17  in area  return area(side, side);
+src/org/demo/Util.java:9  in twice  return shapes.area(2) * 2;
+$ dx refs Color  [symbols]  exit 0
+# refs Color  2 line(s) in 1 file(s)  name-match  cached
+matches by name only; 1 definition(s) of this name exist
+src/org/demo/Color.java:7  in paint  void paint(Color color);
+src/org/demo/Color.java:11  in paint  public void paint(Color color) {
+$ dx refs Color.paint  [symbols]  exit 1
+stderr: dx: refs takes a simple name, not 'Color.paint' (try: dx def Color.paint)
+$ dx refs max --limit 1  [symbols]  exit 0
+# refs max  4 line(s) in 2 file(s)  name-match  cached
+matches by name only; 0 definition(s) of this name exist
+src/org/demo/Shapes.java:4  in -  import static java.lang.Math.max;
+src/org/demo/Shapes.java  1 more
+src/org/demo/Util.java  2 more
+$ dx repos  [symbols]  exit 0
+# symbols  repos  0 imported  import-resolved  cached
+no repos imported; add one with: dx import <metadata file> --as <name>
+$ dx repos --uses lib  [symbols]  exit 1
+stderr: dx: no imported repo named 'lib'
+$ dx import --list  [symbols]  exit 0
+# symbols  imports  0 imported  syntax  fresh
+$ dx export  [symbols]  exit 0
+# symbols  export  18 definitions  syntax  cached
+wrote .dixit/export/dixit-metadata.json
+18 definitions in 4 file(s)  <n> bytes
+$ dx outline src/org/demo/Util.java  [symbols]  exit 0
+# src/org/demo/Util.java  11 lines  syntax  fresh
+public class Util  L3-L11
+  public static String abbreviate(String s, int max)  L4-L6
+  public static int twice(Shapes shapes)  L8-L10
+$ dx slice src/org/demo/Util.java abbreviate  [symbols]  exit 0
+# src/org/demo/Util.java  abbreviate  L4-L6  syntax  cached
+4	    public static String abbreviate(String s, int max) {
+5	        return s.length() <= max ? s : s.substring(0, max) + "...";
+6	    }
+$ dx slice src/org/demo/Util.java Util.twice --doc  [symbols]  exit 0
+# src/org/demo/Util.java  Util.twice  L8-L10  syntax  cached
+8	    public static int twice(Shapes shapes) {
+9	        return shapes.area(2) * 2;
+10	    }
+$ dx where src/org/demo/Util.java twice  [symbols]  exit 0
+# src/org/demo/Util.java  twice  1 match  syntax  cached
+twice:8  public static int twice(Shapes shapes)  L8-L10
+$ dx at src/org/demo/Util.java 5  [symbols]  exit 0
+# src/org/demo/Util.java  line 5  syntax  cached
+public class Util  L3-L11
+  public static String abbreviate(String s, int max)  L4-L6
+$ dx commands  [symbols]  exit 0
+# symbols  commands  0 build systems  detected  fresh
+tools:
+  git  missing
+$ dx modules  [symbols]  exit 0
+# symbols  modules  0 modules  detected  fresh
+$ dx callers Util.twice  [symbols]  exit 1
+stderr: dx: no compiled classes found under symbols; build the project first or pass --classes
+$ dx implementers Shapes  [symbols]  exit 1
+stderr: dx: no compiled classes found under symbols; build the project first or pass --classes
+$ dx history src/org/demo/Util.java  [symbols]  exit 1
+stderr: dx: not a git repository: symbols
+$ dx hotspots  [symbols]  exit 1
+stderr: dx: not a git repository: symbols
+$ dx link --list  [symbols]  exit 0
+# symbols  links  0 links  detected  fresh
+no links; add one with: dx link <folder> or dx link --discover <folder>
+$ dx deps src/com/a/App.java  [deps]  exit 0
+# src/com/a/App.java  deps  4 file(s)  import-resolved  built  <s>
+src/com/a/Helper.java  Helper
+src/com/b/Shape.java  Shape, Shape.Corner
+src/com/b/Tool.java  Tool (import only)
+src/com/c/Palette.java  Palette
+external: 3 import(s) from 2 package(s) outside this repo
+  java.util  2
+  java.io  1
+$ dx deps src/com/a/Helper.java  [deps]  exit 0
+# src/com/a/Helper.java  deps  2 file(s)  import-resolved  cached
+src/com/b/Meter.java  Meter
+src/com/c/Shape.java  Shape
+external: 0 import(s) from 0 package(s) outside this repo
+$ dx deps src/com/a/App.java --json  [deps]  exit 0
+{
+  "file": "src/com/a/App.java",
+  "command": "deps",
+  "precision": "import-resolved",
+  "origin": "cached",
+  "deps": [
+    {
+      "path": "src/com/a/Helper.java",
+      "types": [
+        "Helper"
+      ],
+      "import_only": []
+    },
+    {
+      "path": "src/com/b/Shape.java",
+      "types": [
+        "Shape",
+        "Shape.Corner"
+      ],
+      "import_only": []
+    },
+    {
+      "path": "src/com/b/Tool.java",
+      "types": [],
+      "import_only": [
+        "Tool"
+      ]
+    },
+    {
+      "path": "src/com/c/Palette.java",
+      "types": [
+        "Palette"
+      ],
+      "import_only": []
+    }
+  ],
+  "external": {
+    "imports": 3,
+    "packages": [
+      {
+        "package": "java.util",
+        "count": 2
+      },
+      {
+        "package": "java.io",
+        "count": 1
+      }
+    ]
+  },
+  "unresolved": []
+}
+$ dx dependents src/com/b/Tool.java  [deps]  exit 0
+# src/com/b/Tool.java  dependents  2 file(s)  import-resolved  cached
+src/com/a/App.java  Tool (import only)
+src/com/b/Meter.java  Tool
+$ dx dependents src/com/b/Tool.java --depth 2  [deps]  exit 0
+# src/com/b/Tool.java  dependents  3 file(s)  import-resolved  cached
+src/com/a/App.java  Tool (import only)
+src/com/b/Meter.java  Tool
+depth 2: 1 file(s)
+src/com/a/Helper.java  via src/com/b/Meter.java
+$ dx dependents src/com/b/Tool.java --depth 2 --json  [deps]  exit 0
+{
+  "file": "src/com/b/Tool.java",
+  "command": "dependents",
+  "precision": "import-resolved",
+  "origin": "cached",
+  "depth": 2,
+  "count": 3,
+  "dependents": [
+    {
+      "path": "src/com/a/App.java",
+      "depth": 1,
+      "via": "src/com/b/Tool.java",
+      "types": [],
+      "import_only": [
+        "Tool"
+      ]
+    },
+    {
+      "path": "src/com/b/Meter.java",
+      "depth": 1,
+      "via": "src/com/b/Tool.java",
+      "types": [
+        "Tool"
+      ],
+      "import_only": []
+    },
+    {
+      "path": "src/com/a/Helper.java",
+      "depth": 2,
+      "via": "src/com/b/Meter.java",
+      "types": [
+        "Meter"
+      ],
+      "import_only": []
+    }
+  ],
+  "more": 0
+}
+$ dx dependents src/com/c/Shape.java  [deps]  exit 0
+# src/com/c/Shape.java  dependents  1 file(s)  import-resolved  cached
+src/com/a/Helper.java  Shape
+$ dx dependents src/com/b/Tool.java --depth 2 --limit 1  [deps]  exit 0
+# src/com/b/Tool.java  dependents  3 file(s)  import-resolved  cached
+src/com/a/App.java  Tool (import only)
+2 more file(s)
+$ dx dependents Tool  [deps]  exit 1
+stderr: dx: unsupported file type '' (only .java and .py): Tool
+$ dx deps README.md  [deps]  exit 1
+stderr: dx: unsupported file type '.md' (only .java and .py): README.md

@@ -1,0 +1,9 @@
+[
+  ["function", "Join", 4, 9, 0, ""],
+  ["variable", "single", 11, 11, 0, ""],
+  ["variable", "a", 13, 13, 0, ""],
+  ["variable", "b", 13, 13, 0, ""],
+  ["struct", "Pair", 16, 18, 0, ""],
+  ["field", "A", 17, 17, 1, "Pair"],
+  ["field", "B", 17, 17, 1, "Pair"]
+]

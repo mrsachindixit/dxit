@@ -1,0 +1,22 @@
+[
+  ["class", "Greeter", 6, 28, 0, ""],
+  ["property", "upper", 7, 7, 1, "Greeter"],
+  ["property", "count", 8, 8, 1, "Greeter"],
+  ["constructor", "Greeter", 14, 16, 1, "Greeter"],
+  ["method", "greet", 21, 21, 1, "Greeter"],
+  ["method", "greet", 23, 23, 1, "Greeter"],
+  ["class", "Inner", 25, 27, 1, "Greeter"],
+  ["method", "run", 26, 26, 2, "Greeter.Inner"],
+  ["interface", "Named", 33, 36, 0, ""],
+  ["property", "name", 34, 34, 1, "Named"],
+  ["method", "display", 35, 35, 1, "Named"],
+  ["class", "Point", 41, 41, 0, ""],
+  ["enum", "Color", 46, 51, 0, ""],
+  ["enum_constant", "RED", 47, 47, 1, "Color"],
+  ["enum_constant", "GREEN", 48, 48, 1, "Color"],
+  ["method", "label", 50, 50, 1, "Color"],
+  ["object", "Singleton", 56, 58, 0, ""],
+  ["method", "touch", 57, 57, 1, "Singleton"],
+  ["type", "Str", 63, 63, 0, ""],
+  ["function", "top", 68, 68, 0, ""]
+]

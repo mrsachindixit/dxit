@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="954" height="134" viewBox="0 0 954 134" role="img" aria-label="What the agent sees after its Edit (PostToolUse hook)">
+<rect width="954" height="134" rx="10" fill="#0d1117"/>
+<rect width="954" height="30" rx="10" fill="#161b22"/><rect y="20" width="954" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="5.5" fill="#ff5f56"/><circle cx="36" cy="15" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5.5" fill="#27c93f"/>
+<text x="477.0" y="19.5" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif,-apple-system,Segoe UI,sans-serif" font-size="12">What the agent sees after its Edit (PostToolUse hook)</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">
+<text x="16" y="54" xml:space="preserve"><tspan fill="#e3b341" font-weight="bold">dx: post-edit impact notice:</tspan></text>
+<text x="16" y="73" xml:space="preserve">changed public signature in <tspan fill="#7ee787">src/dxit/impact.py</tspan>: public_signatures_of <tspan fill="#ffa657">[modified]</tspan></text>
+<text x="16" y="92" xml:space="preserve">  local dependents (6): <tspan fill="#7ee787">bench/hr1/eval_offline.py</tspan>, <tspan fill="#7ee787">src/dxit/commands/exact.py</tspan>, <tspan fill="#7ee787">src/dxit/commands/impact.py</tspan>, <tspan fill="#7ee787">src/dxit</tspan>…</text>
+<text x="16" y="111" xml:space="preserve">strong git coupling for <tspan fill="#7ee787">src/dxit/impact.py</tspan> (&gt;=<tspan fill="#ffa657">60%</tspan>, not yet edited): README.md (<tspan fill="#ffa657">75%</tspan>, <tspan fill="#7ee787">3/4</tspan> commits), <tspan fill="#7ee787">docs/remaining-wor</tspan>…</text>
+</g>
+</svg>

@@ -1,0 +1,31 @@
+Classfile /tmp/exact_canned/gx/H.class
+  Last modified Nov 28, 2026; size 211 bytes
+  SHA-256 checksum ee18a2326f929444718f251a3df47aa24b73fc00bebf92be9ae116b945f16515
+  Compiled from "Cases.java"
+interface gx.H<T extends java.lang.Object>
+  minor version: 0
+  major version: 66
+  flags: (0x0600) ACC_INTERFACE, ACC_ABSTRACT
+  this_class: #1                          // gx/H
+  super_class: #3                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 1, attributes: 2
+Constant pool:
+   #1 = Class              #2             // gx/H
+   #2 = Utf8               gx/H
+   #3 = Class              #4             // java/lang/Object
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               handle
+   #6 = Utf8               (Ljava/lang/Object;)V
+   #7 = Utf8               Signature
+   #8 = Utf8               (TT;)V
+   #9 = Utf8               <T:Ljava/lang/Object;>Ljava/lang/Object;
+  #10 = Utf8               SourceFile
+  #11 = Utf8               Cases.java
+{
+  public abstract void handle(T);
+    descriptor: (Ljava/lang/Object;)V
+    flags: (0x0401) ACC_PUBLIC, ACC_ABSTRACT
+    Signature: #8                           // (TT;)V
+}
+Signature: #9                           // <T:Ljava/lang/Object;>Ljava/lang/Object;
+SourceFile: "Cases.java"

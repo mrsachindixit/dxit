@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="579" height="153" viewBox="0 0 579 153" role="img" aria-label="dx link --discover — siblings found from build files">
+<rect width="579" height="153" rx="10" fill="#0d1117"/>
+<rect width="579" height="30" rx="10" fill="#161b22"/><rect y="20" width="579" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="5.5" fill="#ff5f56"/><circle cx="36" cy="15" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5.5" fill="#27c93f"/>
+<text x="289.5" y="19.5" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif,-apple-system,Segoe UI,sans-serif" font-size="12">dx link --discover — siblings found from build files</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">
+<text x="16" y="54" xml:space="preserve"><tspan fill="#7ee787">$</tspan> <tspan fill="#c9d1d9" font-weight="bold">dx link --discover ..</tspan></text>
+<text x="16" y="73" xml:space="preserve"><tspan fill="#56d4dd" font-weight="bold"># lib  link --discover  2 linked  </tspan><tspan fill="#d2a8ff">detected</tspan><tspan fill="#56d4dd">  fresh</tspan></text>
+<text x="16" y="92" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">app  downstream  pom:</tspan> org.fx:lib 1.1</text>
+<text x="16" y="111" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">mid  downstream  pom:</tspan> org.fx:lib 1.0 <tspan fill="#ffa657">(lib is 1.1)</tspan></text>
+<text x="16" y="130" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">no build coordinates (link by hand):</tspan> notes</text>
+</g>
+</svg>

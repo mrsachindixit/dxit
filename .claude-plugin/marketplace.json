@@ -1,0 +1,11 @@
+{
+  "name": "dxit",
+  "owner": {"name": "dxit"},
+  "plugins": [
+    {
+      "name": "dx",
+      "source": "./integrations/claude-code",
+      "description": "dx for Claude Code: change impact (dx impact/brief), exact callers and implementers, cross-repo dependents and version skew, hidden git coupling, and build-failure digests."
+    }
+  ]
+}

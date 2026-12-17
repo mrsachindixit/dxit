@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 64" width="216" height="64" role="img" aria-label="dx(it)">
+  <!-- the mark, then the name read as code: dx applied to it, your code -->
+  <style>
+    .dx { fill: #1f2328; font-weight: 700; }
+    .it { fill: #6a4ce2; font-weight: 400; }
+    .paren { fill: #8c959f; font-weight: 400; }
+    @media (prefers-color-scheme: dark) {
+      .dx { fill: #f0f6fc; }
+      .it { fill: #9887ef; }
+      .paren { fill: #6e7681; }
+    }
+  </style>
+  <defs><linearGradient id="dxit-wm-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#257de0"/><stop offset="1" stop-color="#6a4ce2"/></linearGradient></defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#dxit-wm-g)"/>
+  <g stroke="#fff" stroke-linecap="round" stroke-width="3.2" fill="none">
+    <path d="M14 18h20" opacity=".45"/><path d="M14 25h21" opacity=".45"/><path d="M14 32h16" opacity=".45"/><path d="M14 39h20" opacity=".45"/>
+    <path d="M40 22l8 10-8 10"/>
+  </g>
+  <path d="M14 47h22" stroke="#00e0b0" stroke-width="4" stroke-linecap="round"/>
+  <text x="78" y="44" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="34"><tspan class="dx">dx</tspan><tspan class="paren">(</tspan><tspan class="it">it</tspan><tspan class="paren">)</tspan></text>
+</svg>

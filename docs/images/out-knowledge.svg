@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="665" height="210" viewBox="0 0 665 210" role="img" aria-label="dx insights knowledge — owners and knowledge loss (jsoup)">
+<rect width="665" height="210" rx="10" fill="#0d1117"/>
+<rect width="665" height="30" rx="10" fill="#161b22"/><rect y="20" width="665" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="5.5" fill="#ff5f56"/><circle cx="36" cy="15" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5.5" fill="#27c93f"/>
+<text x="332.5" y="19.5" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif,-apple-system,Segoe UI,sans-serif" font-size="12">dx insights knowledge — owners and knowledge loss (jsoup)</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">
+<text x="16" y="54" xml:space="preserve"><tspan fill="#7ee787">$</tspan> <tspan fill="#c9d1d9" font-weight="bold">dx insights knowledge --inactive-days 365 --no-names</tspan></text>
+<text x="16" y="73" xml:space="preserve"><tspan fill="#56d4dd" font-weight="bold"># jsoup  knowledge  top 50 of 330 file(s)  8 knowledge loss  </tspan><tspan fill="#d2a8ff">git</tspan><tspan fill="#56d4dd">  cached</tspan></text>
+<text x="16" y="92" xml:space="preserve">folder  (root)  8 file(s)  dev 1  <tspan fill="#ffa657">91%</tspan>  <tspan fill="#ffa657">bus factor 1</tspan>  <tspan fill="#ffa657">knowledge loss</tspan> 0 file(s)</text>
+<text x="16" y="111" xml:space="preserve">folder  src  316 file(s)  dev 1  <tspan fill="#ffa657">92%</tspan>  <tspan fill="#ffa657">bus factor 1</tspan>  <tspan fill="#ffa657">knowledge loss</tspan> 6 file(s)</text>
+<text x="16" y="130" xml:space="preserve"><tspan fill="#7ee787">src/main/java/org/jsoup/SerializationException.java</tspan>  dev 25  <tspan fill="#ffa657">100%</tspan>  <tspan fill="#ffa657">knowledge loss</tspan></text>
+<text x="16" y="149" xml:space="preserve"><tspan fill="#7ee787">src/main/java/org/jsoup/select/NodeFilter.java</tspan>  dev 8  <tspan fill="#ffa657">60%</tspan>  <tspan fill="#ffa657">knowledge loss</tspan></text>
+<text x="16" y="168" xml:space="preserve"><tspan fill="#7ee787">src/test/java/org/jsoup/select/CssTest.java</tspan>  dev 128  <tspan fill="#ffa657">68%</tspan>  <tspan fill="#ffa657">knowledge loss</tspan></text>
+<text x="16" y="187" xml:space="preserve"><tspan fill="#8b949e">…</tspan></text>
+</g>
+</svg>

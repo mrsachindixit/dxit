@@ -1,0 +1,17 @@
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running com.acme.WidgetTest
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.05 sec <<< FAILURE!
+testWidget(com.acme.WidgetTest)  Time elapsed: 0.01 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<good> but was:<bad>
+	at org.junit.Assert.fail(Assert.java:88)
+	at com.acme.Widget.check(Widget.java:4)
+	at com.acme.WidgetTest.testWidget(WidgetTest.java:3)
+
+Results :
+
+Failed tests: 
+  WidgetTest.testWidget:3 expected:<good> but was:<bad>
+
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0

@@ -1,0 +1,67 @@
+Classfile /tmp/exact_canned/fx/Square.class
+  Last modified Nov 28, 2026; size 301 bytes
+  SHA-256 checksum 06f39f295e385eeff97c069d0bf292d230023c4c6200c3536cb62a629e0ea1e8
+  Compiled from "Square.java"
+public class fx.Square extends fx.AbstractPolygon
+  minor version: 0
+  major version: 66
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #8                          // fx/Square
+  super_class: #2                         // fx/AbstractPolygon
+  interfaces: 0, fields: 1, methods: 2, attributes: 1
+Constant pool:
+   #1 = Methodref          #2.#3          // fx/AbstractPolygon."<init>":()V
+   #2 = Class              #4             // fx/AbstractPolygon
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               fx/AbstractPolygon
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = Fieldref           #8.#9          // fx/Square.side:D
+   #8 = Class              #10            // fx/Square
+   #9 = NameAndType        #11:#12        // side:D
+  #10 = Utf8               fx/Square
+  #11 = Utf8               side
+  #12 = Utf8               D
+  #13 = Utf8               (D)V
+  #14 = Utf8               Code
+  #15 = Utf8               LineNumberTable
+  #16 = Utf8               area
+  #17 = Utf8               ()D
+  #18 = Utf8               SourceFile
+  #19 = Utf8               Square.java
+{
+  private final double side;
+    descriptor: D
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  public fx.Square(double);
+    descriptor: (D)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=3, args_size=2
+         0: aload_0
+         1: invokespecial #1                  // Method fx/AbstractPolygon."<init>":()V
+         4: aload_0
+         5: dload_1
+         6: putfield      #7                  // Field side:D
+         9: return
+      LineNumberTable:
+        line 6: 0
+        line 7: 4
+        line 8: 9
+
+  public double area();
+    descriptor: ()D
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #7                  // Field side:D
+         4: aload_0
+         5: getfield      #7                  // Field side:D
+         8: dmul
+         9: dreturn
+      LineNumberTable:
+        line 12: 0
+}
+SourceFile: "Square.java"

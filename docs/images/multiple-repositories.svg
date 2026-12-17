@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" role="img" aria-label="Three checked-out repositories, lib, mid and app, linked by dx link --discover from their pom.xml files. mid declares lib 1.0 while the checkout is 1.1, which dx flags. One command with --repo all answers across all three. Side notes: a repository reached through a link of a link is read only, and dx export / dx import cover a repository with no checkout.">
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+    .mono { white-space: pre; font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; }
+    .txt { fill: #1f2328; }
+    .muted { fill: #59636e; }
+    .box { fill: #f6f8fa; stroke: #d1d9e0; stroke-width: 1.5; }
+    .card { fill: #ffffff; stroke: #d1d9e0; stroke-width: 1.5; }
+    .line { stroke: #59636e; stroke-width: 1.5; fill: none; }
+    .head { fill: #59636e; }
+    .c-blue { fill: #257de0; }
+    .s-blue { stroke: #257de0; }
+    .c-violet { fill: #6a4ce2; }
+    .s-violet { stroke: #6a4ce2; }
+    .c-orange { fill: #f47230; }
+    .s-orange { stroke: #f47230; }
+    .c-pink { fill: #ee7fac; }
+    .s-pink { stroke: #ee7fac; }
+    .c-amber { fill: #f2a600; }
+    .s-amber { stroke: #f2a600; }
+    .c-teal { fill: #00b894; }
+    .s-teal { stroke: #00b894; }
+    .c-green { fill: #008a17; }
+    .s-green { stroke: #008a17; }
+    @media (prefers-color-scheme: dark) {
+      .txt { fill: #f0f6fc; }
+      .muted { fill: #9198a1; }
+      .box { fill: #161b22; stroke: #3d444d; }
+      .card { fill: #0d1117; stroke: #3d444d; }
+      .line { stroke: #9198a1; }
+      .head { fill: #9198a1; }
+      .c-blue { fill: #338ced; }
+      .s-blue { stroke: #338ced; }
+      .c-violet { fill: #9887ef; }
+      .s-violet { stroke: #9887ef; }
+      .c-orange { fill: #e76624; }
+      .s-orange { stroke: #e76624; }
+      .c-pink { fill: #e24d8b; }
+      .s-pink { stroke: #e24d8b; }
+      .c-amber { fill: #d28e05; }
+      .s-amber { stroke: #d28e05; }
+      .c-teal { fill: #00a888; }
+      .s-teal { stroke: #00a888; }
+      .c-green { fill: #0aac23; }
+      .s-green { stroke: #0aac23; }
+    }
+  </style>
+  <defs>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 z" class="c-teal"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 z" class="c-orange"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 z" class="c-amber"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 z" class="head"/>
+    </marker>
+  </defs>
+  <rect x="16" y="6" width="630" height="268" rx="10" class="box"/>
+  <text x="24" y="26" class="sans txt" font-size="14" font-weight="600">Linked from their build files</text>
+  <text x="232" y="26" class="mono muted" font-size="11">dx link --discover ..</text>
+  <text x="24" y="44" class="sans muted" font-size="11.5">pom.xml, Gradle, package.json, pyproject, Cargo, go.mod: read as data, never run. Links stay in .dixit/links.json.</text>
+  <path d="M 553 104 C 553 58, 109 58, 109 100" class="s-teal" stroke-width="1.5" fill="none" marker-end="url(#arr-teal)"/>
+  <rect x="196" y="60" width="270" height="22" rx="11" class="card"/>
+  <text x="331" y="75" text-anchor="middle" class="mono txt" font-size="10.5">app uses lib · <tspan class="c-teal">pom: org.fx:lib 1.1</tspan></text>
+  <rect x="24" y="104" width="170" height="86" rx="8" class="card"/>
+  <rect x="24" y="104" width="170" height="4" rx="2" class="c-teal"/>
+  <text x="36" y="128" class="mono txt" font-size="14" font-weight="700">lib/</text>
+  <text x="182" y="128" text-anchor="end" class="sans muted" font-size="11">this · cached</text>
+  <text x="36" y="152" class="mono txt" font-size="11">org.fx:lib 1.1</text>
+  <text x="36" y="174" class="sans muted" font-size="11">Core.java · Text.java</text>
+  <rect x="246" y="104" width="170" height="86" rx="8" class="card"/>
+  <rect x="246" y="104" width="170" height="4" rx="2" class="c-teal"/>
+  <text x="258" y="128" class="mono txt" font-size="14" font-weight="700">mid/</text>
+  <text x="404" y="128" text-anchor="end" class="sans muted" font-size="11">linked · cached</text>
+  <text x="258" y="152" class="mono txt" font-size="11">org.fx:mid 1.0</text>
+  <text x="258" y="174" class="sans muted" font-size="11">Checks · Filter · Service</text>
+  <rect x="468" y="104" width="170" height="86" rx="8" class="card"/>
+  <rect x="468" y="104" width="170" height="4" rx="2" class="c-teal"/>
+  <text x="480" y="128" class="mono txt" font-size="14" font-weight="700">app/</text>
+  <text x="626" y="128" text-anchor="end" class="sans muted" font-size="11">linked · cached</text>
+  <text x="480" y="152" class="mono txt" font-size="11">org.fx:app</text>
+  <text x="480" y="174" class="sans muted" font-size="11">Main · Report · Batch · Runner</text>
+  <path d="M 300 190 L 300 212 L 109 212 L 109 196" class="s-orange" stroke-width="1.5" fill="none" marker-end="url(#arr-orange)"/>
+  <path d="M 553 190 L 553 212 L 362 212 L 362 196" class="s-teal" stroke-width="1.5" fill="none" marker-end="url(#arr-teal)"/>
+  <text x="124" y="232" class="sans txt" font-size="11.5">mid uses lib · 3 files</text>
+  <text x="124" y="248" class="mono c-orange" font-size="10.5" font-weight="600">pom: org.fx:lib 1.0 (lib is 1.1)</text>
+  <text x="124" y="263" class="sans muted" font-size="10.5">declared version differs from the checkout: flagged</text>
+  <text x="377" y="232" class="sans txt" font-size="11.5">app uses mid · 2 files</text>
+  <text x="377" y="248" class="mono c-teal" font-size="10.5">pom: org.fx:mid 1.0</text>
+  <rect x="656" y="16" width="208" height="126" rx="8" class="box"/>
+  <rect x="656" y="16" width="4" height="126" rx="2" class="c-amber"/>
+  <text x="670" y="38" class="sans txt" font-size="13" font-weight="600">Link of a link</text>
+  <text x="670" y="58" class="sans muted" font-size="11">Reached through a linked repository;</text>
+  <text x="670" y="73" class="sans muted" font-size="11">dx repos shows it as via &lt;repo&gt;.</text>
+  <text x="670" y="88" class="sans muted" font-size="11">Read only: its index is never written.</text>
+  <text x="670" y="103" class="mono c-orange" font-size="10">note: &lt;repo&gt; index is out</text>
+  <text x="670" y="118" class="mono c-orange" font-size="10">of date (N files changed)</text>
+  <rect x="656" y="152" width="208" height="118" rx="8" class="box"/>
+  <rect x="656" y="152" width="4" height="118" rx="2" class="c-violet"/>
+  <text x="670" y="174" class="sans txt" font-size="13" font-weight="600">No checkout?</text>
+  <text x="670" y="194" class="mono txt" font-size="10.5">dx export</text>
+  <text x="670" y="209" class="mono txt" font-size="10.5">dx import &lt;file&gt; --as &lt;name&gt;</text>
+  <text x="670" y="224" class="sans muted" font-size="11">Same dependents and refs rows from</text>
+  <text x="670" y="239" class="sans muted" font-size="11">metadata (format 2); a note when a</text>
+  <text x="670" y="254" class="sans muted" font-size="11">file is older than 30 days.</text>
+  <rect x="16" y="284" width="848" height="204" rx="10" class="box"/>
+  <text x="32" y="308" class="mono txt" font-size="12.5" font-weight="700">$ dx dependents Core --repo all --depth 2</text>
+  <text x="848" y="308" text-anchor="end" class="sans muted" font-size="11">--repo all also on def · refs · deps</text>
+  <rect x="28" y="318" width="824" height="160" rx="6" class="card"/>
+  <text x="40" y="338" class="mono txt" font-size="10.5" font-weight="600"># src/main/java/org/fx/lib/Core.java  dependents  8 file(s)  <tspan class="c-violet">import-resolved</tspan>  <tspan class="c-green">cached, app cached, mid cached</tspan></text>
+  <text x="40" y="356" class="mono txt" font-size="10.5"><tspan class="c-teal" font-weight="600"></tspan>src/main/java/org/fx/lib/Text.java  Core</text>
+  <text x="40" y="371" class="mono txt" font-size="10.5"><tspan class="c-teal" font-weight="600">app:</tspan>src/main/java/org/fx/app/Main.java  Core</text>
+  <text x="40" y="386" class="mono txt" font-size="10.5"><tspan class="c-teal" font-weight="600">app:</tspan>src/main/java/org/fx/app/Report.java  Core</text>
+  <text x="40" y="401" class="mono txt" font-size="10.5"><tspan class="c-teal" font-weight="600">mid:</tspan>src/main/java/org/fx/mid/Checks.java  Core</text>
+  <text x="40" y="416" class="mono txt" font-size="10.5"><tspan class="c-teal" font-weight="600">mid:</tspan>src/main/java/org/fx/mid/Filter.java  Core</text>
+  <text x="40" y="431" class="mono txt" font-size="10.5"><tspan class="c-teal" font-weight="600">mid:</tspan>src/main/java/org/fx/mid/Service.java  Core</text>
+  <line x1="446" y1="348" x2="446" y2="440" class="line" stroke-dasharray="2,3"/>
+  <text x="460" y="356" class="mono muted" font-size="10.5">depth 2: 2 file(s)</text>
+  <text x="460" y="374" class="mono txt" font-size="10.5"><tspan class="c-teal" font-weight="600">app:</tspan>src/main/java/org/fx/app/Batch.java</text>
+  <text x="476" y="389" class="mono muted" font-size="10">via mid:src/main/java/org/fx/mid/Service.java</text>
+  <text x="460" y="407" class="mono txt" font-size="10.5"><tspan class="c-teal" font-weight="600">app:</tspan>src/main/java/org/fx/app/Runner.java</text>
+  <text x="476" y="422" class="mono muted" font-size="10">via app:src/main/java/org/fx/app/Main.java</text>
+  <text x="40" y="466" class="sans muted" font-size="11">Each linked index is refreshed first; a row from another repository is written &lt;repo&gt;:&lt;path&gt;, so ../&lt;repo&gt;/&lt;path&gt; is the file.</text>
+</svg>

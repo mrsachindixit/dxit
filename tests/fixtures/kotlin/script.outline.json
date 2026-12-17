@@ -1,0 +1,6 @@
+[
+  ["property", "greeting", 3, 3, 0, ""],
+  ["class", "Helper", 5, 7, 0, ""],
+  ["method", "run", 6, 6, 1, "Helper"],
+  ["function", "twice", 9, 9, 0, ""]
+]

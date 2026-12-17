@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="876" height="248" viewBox="0 0 876 248" role="img" aria-label="dx dependents --repo all — downstream files in other repositories">
+<rect width="876" height="248" rx="10" fill="#0d1117"/>
+<rect width="876" height="30" rx="10" fill="#161b22"/><rect y="20" width="876" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="5.5" fill="#ff5f56"/><circle cx="36" cy="15" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5.5" fill="#27c93f"/>
+<text x="438.0" y="19.5" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif,-apple-system,Segoe UI,sans-serif" font-size="12">dx dependents --repo all — downstream files in other repositories</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">
+<text x="16" y="54" xml:space="preserve"><tspan fill="#7ee787">$</tspan> <tspan fill="#c9d1d9" font-weight="bold">dx dependents Core --repo all --depth 2</tspan></text>
+<text x="16" y="73" xml:space="preserve"><tspan fill="#56d4dd" font-weight="bold"># src/main/java/org/fx/lib/Core.java  dependents  8 file(s)  </tspan><tspan fill="#d2a8ff">import-resolved</tspan><tspan fill="#56d4dd">  cached, app cached, mid cached</tspan></text>
+<text x="16" y="92" xml:space="preserve"><tspan fill="#7ee787">src/main/java/org/fx/lib/Text.java</tspan>  Core</text>
+<text x="16" y="111" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">app:</tspan><tspan fill="#7ee787">src/main/java/org/fx/app/Main.java</tspan>  Core</text>
+<text x="16" y="130" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">app:</tspan><tspan fill="#7ee787">src/main/java/org/fx/app/Report.java</tspan>  Core</text>
+<text x="16" y="149" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">mid:</tspan><tspan fill="#7ee787">src/main/java/org/fx/mid/Checks.java</tspan>  Core</text>
+<text x="16" y="168" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">mid:</tspan><tspan fill="#7ee787">src/main/java/org/fx/mid/Service.java</tspan>  Core</text>
+<text x="16" y="187" xml:space="preserve">depth 2: 2 file(s)</text>
+<text x="16" y="206" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">app:</tspan><tspan fill="#7ee787">src/main/java/org/fx/app/Batch.java</tspan>  via <tspan fill="#7ee787">mid:src/main/java/org/fx/mid/Service.java</tspan></text>
+<text x="16" y="225" xml:space="preserve"><tspan fill="#79c0ff" font-weight="bold">app:</tspan><tspan fill="#7ee787">src/main/java/org/fx/app/Runner.java</tspan>  via <tspan fill="#7ee787">app:src/main/java/org/fx/app/Main.java</tspan></text>
+</g>
+</svg>

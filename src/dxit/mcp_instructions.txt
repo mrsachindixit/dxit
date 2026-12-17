@@ -1,0 +1,7 @@
+These tools answer questions about this repository from local indexes, in one call each:
+- change impact (broken signatures, callers, coupling, cross-repo blast radius, tests): brief
+- who implements a type or calls a method (exact from bytecode, SCIP, or LSP): implementers, callers
+- files that depend on a file (local, bytecode, or across linked repositories): dependents
+- tests likely affected by changed files: affected
+- build or test failure log reduced to failing tests and stack frames: digest
+Each answer starts with a `#` header stating its precision (`exact`, `import-resolved`, `git`, etc.) and notes what it could not see.

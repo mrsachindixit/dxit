@@ -1,0 +1,303 @@
+Classfile /tmp/exact_canned/fx/Client.class
+  Last modified Nov 28, 2026; size 2573 bytes
+  SHA-256 checksum b513c42545559756d384990be28786336d0bd3928a86d48972895a7f6a03c505
+  Compiled from "Client.java"
+public class fx.Client
+  minor version: 0
+  major version: 66
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #86                         // fx/Client
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 9, attributes: 4
+Constant pool:
+    #1 = Methodref          #2.#3         // java/lang/Object."<init>":()V
+    #2 = Class              #4            // java/lang/Object
+    #3 = NameAndType        #5:#6         // "<init>":()V
+    #4 = Utf8               java/lang/Object
+    #5 = Utf8               <init>
+    #6 = Utf8               ()V
+    #7 = InterfaceMethodref #8.#9         // fx/Shape.describe:()Ljava/lang/String;
+    #8 = Class              #10           // fx/Shape
+    #9 = NameAndType        #11:#12       // describe:()Ljava/lang/String;
+   #10 = Utf8               fx/Shape
+   #11 = Utf8               describe
+   #12 = Utf8               ()Ljava/lang/String;
+   #13 = InterfaceMethodref #8.#14        // fx/Shape.area:()D
+   #14 = NameAndType        #15:#16       // area:()D
+   #15 = Utf8               area
+   #16 = Utf8               ()D
+   #17 = Methodref          #18.#9        // fx/Square.describe:()Ljava/lang/String;
+   #18 = Class              #19           // fx/Square
+   #19 = Utf8               fx/Square
+   #20 = Methodref          #18.#14       // fx/Square.area:()D
+   #21 = Methodref          #22.#9        // fx/Circle.describe:()Ljava/lang/String;
+   #22 = Class              #23           // fx/Circle
+   #23 = Utf8               fx/Circle
+   #24 = InvokeDynamic      #0:#25        // #0:accept:()Ljava/util/function/Consumer;
+   #25 = NameAndType        #26:#27       // accept:()Ljava/util/function/Consumer;
+   #26 = Utf8               accept
+   #27 = Utf8               ()Ljava/util/function/Consumer;
+   #28 = InterfaceMethodref #29.#30       // java/util/List.forEach:(Ljava/util/function/Consumer;)V
+   #29 = Class              #31           // java/util/List
+   #30 = NameAndType        #32:#33       // forEach:(Ljava/util/function/Consumer;)V
+   #31 = Utf8               java/util/List
+   #32 = Utf8               forEach
+   #33 = Utf8               (Ljava/util/function/Consumer;)V
+   #34 = InterfaceMethodref #29.#35       // java/util/List.stream:()Ljava/util/stream/Stream;
+   #35 = NameAndType        #36:#37       // stream:()Ljava/util/stream/Stream;
+   #36 = Utf8               stream
+   #37 = Utf8               ()Ljava/util/stream/Stream;
+   #38 = InvokeDynamic      #1:#39        // #1:apply:()Ljava/util/function/Function;
+   #39 = NameAndType        #40:#41       // apply:()Ljava/util/function/Function;
+   #40 = Utf8               apply
+   #41 = Utf8               ()Ljava/util/function/Function;
+   #42 = InterfaceMethodref #43.#44       // java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+   #43 = Class              #45           // java/util/stream/Stream
+   #44 = NameAndType        #46:#47       // map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+   #45 = Utf8               java/util/stream/Stream
+   #46 = Utf8               map
+   #47 = Utf8               (Ljava/util/function/Function;)Ljava/util/stream/Stream;
+   #48 = InterfaceMethodref #43.#49       // java/util/stream/Stream.count:()J
+   #49 = NameAndType        #50:#51       // count:()J
+   #50 = Utf8               count
+   #51 = Utf8               ()J
+   #52 = Methodref          #53.#54       // fx/Util.fmt:(I)Ljava/lang/String;
+   #53 = Class              #55           // fx/Util
+   #54 = NameAndType        #56:#57       // fmt:(I)Ljava/lang/String;
+   #55 = Utf8               fx/Util
+   #56 = Utf8               fmt
+   #57 = Utf8               (I)Ljava/lang/String;
+   #58 = String             #59           // a
+   #59 = Utf8               a
+   #60 = Methodref          #53.#61       // fx/Util.fmt:(Ljava/lang/String;)Ljava/lang/String;
+   #61 = NameAndType        #56:#62       // fmt:(Ljava/lang/String;)Ljava/lang/String;
+   #62 = Utf8               (Ljava/lang/String;)Ljava/lang/String;
+   #63 = String             #64           // b
+   #64 = Utf8               b
+   #65 = InvokeDynamic      #2:#66        // #2:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+   #66 = NameAndType        #67:#68       // makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+   #67 = Utf8               makeConcatWithConstants
+   #68 = Utf8               (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+   #69 = Class              #70           // fx/Client$1
+   #70 = Utf8               fx/Client$1
+   #71 = Methodref          #69.#72       // fx/Client$1."<init>":(Lfx/Client;)V
+   #72 = NameAndType        #5:#73        // "<init>":(Lfx/Client;)V
+   #73 = Utf8               (Lfx/Client;)V
+   #74 = Fieldref           #75.#76       // java/lang/System.out:Ljava/io/PrintStream;
+   #75 = Class              #77           // java/lang/System
+   #76 = NameAndType        #78:#79       // out:Ljava/io/PrintStream;
+   #77 = Utf8               java/lang/System
+   #78 = Utf8               out
+   #79 = Utf8               Ljava/io/PrintStream;
+   #80 = Methodref          #81.#82       // java/io/PrintStream.println:(D)V
+   #81 = Class              #83           // java/io/PrintStream
+   #82 = NameAndType        #84:#85       // println:(D)V
+   #83 = Utf8               java/io/PrintStream
+   #84 = Utf8               println
+   #85 = Utf8               (D)V
+   #86 = Class              #87           // fx/Client
+   #87 = Utf8               fx/Client
+   #88 = Utf8               Code
+   #89 = Utf8               LineNumberTable
+   #90 = Utf8               total
+   #91 = Utf8               (Lfx/Shape;)D
+   #92 = Utf8               side
+   #93 = Utf8               (Lfx/Square;)D
+   #94 = Utf8               round
+   #95 = Utf8               (Lfx/Circle;)Ljava/lang/String;
+   #96 = Utf8               run
+   #97 = Utf8               (Ljava/util/List;)V
+   #98 = Utf8               Signature
+   #99 = Utf8               (Ljava/util/List<Lfx/Shape;>;)V
+  #100 = Utf8               number
+  #101 = Utf8               text
+  #102 = Utf8               unit
+  #103 = Utf8               ()Lfx/Shape;
+  #104 = Utf8               lambda$run$0
+  #105 = Utf8               (Lfx/Shape;)V
+  #106 = Utf8               SourceFile
+  #107 = Utf8               Client.java
+  #108 = Utf8               NestMembers
+  #109 = Class              #110          // fx/Client$Tile
+  #110 = Utf8               fx/Client$Tile
+  #111 = Utf8               BootstrapMethods
+  #112 = MethodType         #113          //  (Ljava/lang/Object;)V
+  #113 = Utf8               (Ljava/lang/Object;)V
+  #114 = MethodHandle       6:#115        // REF_invokeStatic fx/Client.lambda$run$0:(Lfx/Shape;)V
+  #115 = Methodref          #86.#116      // fx/Client.lambda$run$0:(Lfx/Shape;)V
+  #116 = NameAndType        #104:#105     // lambda$run$0:(Lfx/Shape;)V
+  #117 = MethodType         #105          //  (Lfx/Shape;)V
+  #118 = MethodType         #119          //  (Ljava/lang/Object;)Ljava/lang/Object;
+  #119 = Utf8               (Ljava/lang/Object;)Ljava/lang/Object;
+  #120 = MethodHandle       9:#7          // REF_invokeInterface fx/Shape.describe:()Ljava/lang/String;
+  #121 = MethodType         #122          //  (Lfx/Shape;)Ljava/lang/String;
+  #122 = Utf8               (Lfx/Shape;)Ljava/lang/String;
+  #123 = String             #124          // \u0001\u0001
+  #124 = Utf8               \u0001\u0001
+  #125 = MethodHandle       6:#126        // REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #126 = Methodref          #127.#128     // java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #127 = Class              #129          // java/lang/invoke/LambdaMetafactory
+  #128 = NameAndType        #130:#131     // metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #129 = Utf8               java/lang/invoke/LambdaMetafactory
+  #130 = Utf8               metafactory
+  #131 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #132 = MethodHandle       6:#133        // REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #133 = Methodref          #134.#135     // java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #134 = Class              #136          // java/lang/invoke/StringConcatFactory
+  #135 = NameAndType        #67:#137      // makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #136 = Utf8               java/lang/invoke/StringConcatFactory
+  #137 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #138 = Utf8               InnerClasses
+  #139 = Utf8               Tile
+  #140 = Class              #141          // java/lang/invoke/MethodHandles$Lookup
+  #141 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #142 = Class              #143          // java/lang/invoke/MethodHandles
+  #143 = Utf8               java/lang/invoke/MethodHandles
+  #144 = Utf8               Lookup
+{
+  public fx.Client();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 5: 0
+
+  static double total(fx.Shape);
+    descriptor: (Lfx/Shape;)D
+    flags: (0x0008) ACC_STATIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: invokeinterface #7,  1            // InterfaceMethod fx/Shape.describe:()Ljava/lang/String;
+         6: pop
+         7: aload_0
+         8: invokeinterface #13,  1           // InterfaceMethod fx/Shape.area:()D
+        13: dreturn
+      LineNumberTable:
+        line 7: 0
+        line 8: 7
+
+  static double side(fx.Square);
+    descriptor: (Lfx/Square;)D
+    flags: (0x0008) ACC_STATIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: invokevirtual #17                 // Method fx/Square.describe:()Ljava/lang/String;
+         4: pop
+         5: aload_0
+         6: invokevirtual #20                 // Method fx/Square.area:()D
+         9: dreturn
+      LineNumberTable:
+        line 12: 0
+        line 13: 5
+
+  static java.lang.String round(fx.Circle);
+    descriptor: (Lfx/Circle;)Ljava/lang/String;
+    flags: (0x0008) ACC_STATIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokevirtual #21                 // Method fx/Circle.describe:()Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 17: 0
+
+  void run(java.util.List<fx.Shape>);
+    descriptor: (Ljava/util/List;)V
+    flags: (0x0000)
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_1
+         1: invokedynamic #24,  0             // InvokeDynamic #0:accept:()Ljava/util/function/Consumer;
+         6: invokeinterface #28,  2           // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+        11: aload_1
+        12: invokeinterface #34,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+        17: invokedynamic #38,  0             // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+        22: invokeinterface #42,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+        27: invokeinterface #48,  1           // InterfaceMethod java/util/stream/Stream.count:()J
+        32: pop2
+        33: return
+      LineNumberTable:
+        line 21: 0
+        line 22: 11
+        line 23: 33
+    Signature: #99                          // (Ljava/util/List<Lfx/Shape;>;)V
+
+  java.lang.String number();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0000)
+    Code:
+      stack=1, locals=1, args_size=1
+         0: iconst_1
+         1: invokestatic  #52                 // Method fx/Util.fmt:(I)Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 26: 0
+
+  java.lang.String text();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0000)
+    Code:
+      stack=2, locals=1, args_size=1
+         0: ldc           #58                 // String a
+         2: invokestatic  #60                 // Method fx/Util.fmt:(Ljava/lang/String;)Ljava/lang/String;
+         5: ldc           #63                 // String b
+         7: invokestatic  #60                 // Method fx/Util.fmt:(Ljava/lang/String;)Ljava/lang/String;
+        10: invokedynamic #65,  0             // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        15: areturn
+      LineNumberTable:
+        line 30: 0
+
+  fx.Shape unit();
+    descriptor: ()Lfx/Shape;
+    flags: (0x0000)
+    Code:
+      stack=3, locals=1, args_size=1
+         0: new           #69                 // class fx/Client$1
+         3: dup
+         4: aload_0
+         5: invokespecial #71                 // Method fx/Client$1."<init>":(Lfx/Client;)V
+         8: areturn
+      LineNumberTable:
+        line 34: 0
+
+  private static void lambda$run$0(fx.Shape);
+    descriptor: (Lfx/Shape;)V
+    flags: (0x100a) ACC_PRIVATE, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=3, locals=1, args_size=1
+         0: getstatic     #74                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         3: aload_0
+         4: invokeinterface #13,  1           // InterfaceMethod fx/Shape.area:()D
+         9: invokevirtual #80                 // Method java/io/PrintStream.println:(D)V
+        12: return
+      LineNumberTable:
+        line 21: 0
+}
+SourceFile: "Client.java"
+NestMembers:
+  fx/Client$Tile
+  fx/Client$1
+BootstrapMethods:
+  0: #125 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #112 (Ljava/lang/Object;)V
+      #114 REF_invokeStatic fx/Client.lambda$run$0:(Lfx/Shape;)V
+      #117 (Lfx/Shape;)V
+  1: #125 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #118 (Ljava/lang/Object;)Ljava/lang/Object;
+      #120 REF_invokeInterface fx/Shape.describe:()Ljava/lang/String;
+      #121 (Lfx/Shape;)Ljava/lang/String;
+  2: #132 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #123 \u0001\u0001
+InnerClasses:
+  #69;                                    // class fx/Client$1
+  static #139= #109 of #86;               // Tile=class fx/Client$Tile of class fx/Client
+  public static final #144= #140 of #142; // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

@@ -1,0 +1,8 @@
+[
+  ["interface", "PanelProps", 4, 8, 0, ""],
+  ["property", "title", 5, 5, 1, "PanelProps"],
+  ["property", "items", 6, 6, 1, "PanelProps"],
+  ["property", "children", 7, 7, 1, "PanelProps"],
+  ["function", "Panel", 11, 13, 0, ""],
+  ["field", "makeTag", 15, 15, 0, ""]
+]

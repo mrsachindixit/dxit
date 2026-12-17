@@ -1,0 +1,5 @@
+[
+  ["function", "Panel", 2, 4, 0, ""],
+  ["class", "Boundary", 6, 10, 0, ""],
+  ["method", "render", 7, 9, 1, "Boundary"]
+]

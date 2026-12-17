@@ -1,0 +1,6 @@
+[
+  ["class", "Good", 1, 4, 0, ""],
+  ["method", "Ok", 3, 3, 1, "Good"],
+  ["class", "Bad", 6, 12, 0, ""],
+  ["method", "Broken", 8, 11, 1, "Bad"]
+]

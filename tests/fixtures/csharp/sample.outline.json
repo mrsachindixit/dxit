@@ -1,0 +1,18 @@
+[
+  ["class", "Greeter", 6, 31, 0, ""],
+  ["property", "Name", 10, 10, 1, "Greeter"],
+  ["field", "_count", 12, 12, 1, "Greeter"],
+  ["constructor", "Greeter", 15, 18, 1, "Greeter"],
+  ["method", "Greet", 21, 24, 1, "Greeter"],
+  ["method", "Greet", 27, 30, 1, "Greeter"],
+  ["struct", "Point", 34, 39, 0, ""],
+  ["field", "X", 37, 37, 1, "Point"],
+  ["field", "Y", 38, 38, 1, "Point"],
+  ["interface", "IShape", 42, 46, 0, ""],
+  ["method", "Area", 45, 45, 1, "IShape"],
+  ["enum", "Color", 49, 54, 0, ""],
+  ["enum_constant", "Red", 52, 52, 1, "Color"],
+  ["enum_constant", "Green", 53, 53, 1, "Color"],
+  ["record", "Person", 57, 57, 0, ""],
+  ["type", "Adder", 60, 60, 0, ""]
+]

@@ -1,0 +1,8 @@
+> Task :test FAILED
+
+WidgetTest > testWidget() FAILED
+    org.opentest4j.AssertionFailedError at WidgetTest.java:3
+
+2 tests completed, 1 failed
+
+FAILURE: Build failed with an exception.
